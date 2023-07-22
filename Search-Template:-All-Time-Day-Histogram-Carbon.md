@@ -1,7 +1,7 @@
 This search query will generate the amount of carbon produced each day.
 
-```json
 POST /renewable-record-001/_search
+```json
 {
   "size": 0,
   "query": {
