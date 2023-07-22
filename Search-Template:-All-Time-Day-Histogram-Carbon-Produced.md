@@ -4,6 +4,7 @@ Generates the amount of carbon produced each day.
   * Request passed through climate aware proxy and was delegated to lowest carbon available region for the service called.
 * called = true
   * Document represents the actual call since placeholders docs exist to cover other regions. This is done to calculate carbon saved, etc.
+* should include organization.keyword filter for carbon produced per org.
 
 POST /renewable-record-001/_search
 ```json
