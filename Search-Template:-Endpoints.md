@@ -1,3 +1,5 @@
+Generates emissions related metrics for resources.
+
 POST /renewable-record-001/_search
 
 ```json
