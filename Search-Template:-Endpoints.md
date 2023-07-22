@@ -1,4 +1,4 @@
-Generates emissions related metrics for resources.
+Generates emissions related metrics for called resources.
 
 POST /renewable-record-001/_search
 
