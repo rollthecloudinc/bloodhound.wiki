@@ -82,3 +82,5 @@ POST /renewable-record-001/_search
   }
 }
 ```
+
+We can just use energy-grid-carbon-intensity-001 index instead for this data. Going to be much quicker to.
