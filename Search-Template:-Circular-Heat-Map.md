@@ -20,10 +20,10 @@ https://github.com/rollthecloudinc/bloodhound/issues/20
     }
   },
   "aggs": {
-    "dayHistogram": {
+    "hourHistogram": {
       "date_histogram": {
         "field": "created_date",
-        "interval": "day"
+        "interval": "hour"
       },
       "aggs": {
         "regions": {
