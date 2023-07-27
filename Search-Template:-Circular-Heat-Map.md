@@ -45,3 +45,40 @@ By hour each regions average grid intensity.
   }
 }
 ```
+
+Above doesn't work. This is slow as shit though…
+
+POST /renewable-record-001/_search
+```json
+{
+  "size": 0,
+  "_source": false,
+  "query": {
+    "match_all": {}
+   },
+  "aggs": {
+    "hours": {
+            "terms" : {
+                "script" : {
+                    "source": "doc['created_date'].size() == 0 ? 0 : doc['created_date'].value.getHour()",
+                    "lang": "painless"
+                }
+            },
+      "aggs": {
+        "regions": {
+          "terms": {
+            "field": "region.keyword"
+          },
+          "aggs": {
+            "avgIntensity": {
+              "avg": {
+                "field": "intensity"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
