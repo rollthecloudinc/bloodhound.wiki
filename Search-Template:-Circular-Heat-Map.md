@@ -20,15 +20,22 @@ https://github.com/rollthecloudinc/bloodhound/issues/20
     }
   },
   "aggs": {
-    "hourHistogram": {
+    "dayHistogram": {
       "date_histogram": {
         "field": "created_date",
-        "interval": "hour"
+        "interval": "day"
       },
       "aggs": {
-        "totalCarbon": {
-          "sum": {
-            "field": "carbon"
+        "regions": {
+          "terms": {
+            "field": "region.keyword"
+          },
+          "aggs": {
+            "avgIntensity": {
+              "avg": {
+                "field": "intensity"
+              }
+            }
           }
         }
       }
