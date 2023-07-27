@@ -36,6 +36,13 @@ POST /renewable-record-001/_search
         "regions": {
           "terms": {
             "field": "region.keyword"
+          },
+          "aggs": {
+            "avgIntensity": {
+              "avg": {
+                "field": "intensity"
+              }
+            }
           }
         }
       }
