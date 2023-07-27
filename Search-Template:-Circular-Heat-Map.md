@@ -1,5 +1,7 @@
 https://github.com/rollthecloudinc/bloodhound/issues/20
 
+By hour each regions average grid intensity.
+
 ```json
 {
   "size": 0,
