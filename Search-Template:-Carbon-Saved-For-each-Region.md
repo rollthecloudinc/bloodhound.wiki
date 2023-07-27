@@ -1,0 +1,1 @@
+Given a single region what is the carbon saved by redirecting to a different one.
