@@ -33,9 +33,9 @@ POST /renewable-record-001/_search
         "interval": "day"
       },
       "aggs": {
-        "totalCarbon": {
-          "sum": {
-            "field": "carbon"
+        "regions": {
+          "terms": {
+            "field": "region.keyword"
           }
         }
       }
